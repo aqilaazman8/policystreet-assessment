@@ -68,10 +68,6 @@ digital-rep-portal-tests/
    # macOS / Linux
    export TEST_EMAIL="your.test.account@example.com"
    export TEST_PASSWORD="YourPassword1!"
-
-   # Windows (PowerShell)
-   $env:TEST_EMAIL="your.test.account@example.com"
-   $env:TEST_PASSWORD="YourPassword1!"
    ```
 
 ## Running the tests
