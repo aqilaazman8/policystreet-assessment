@@ -41,11 +41,8 @@ digital-rep-portal-tests/
    ```bash
    python -m venv venv
 
-   # macOS / Linux
+   # macOS
    source venv/bin/activate
-
-   # Windows
-   venv\Scripts\activate
    ```
 
 3. Install the packages:
@@ -61,11 +58,11 @@ digital-rep-portal-tests/
    ```
 
 5. Set the URL and test account:
-   - Change `base_url` in `pytest.ini` to the portal's QA/staging URL.
+   - Change `base_url` in `pytest.ini` to the portal's URL.
    - Set the test account (otherwise dummy values from `test_data.py` are used):
 
    ```bash
-   # macOS / Linux
+   # macOS
    export TEST_EMAIL="your.test.account@example.com"
    export TEST_PASSWORD="YourPassword1!"
    ```
